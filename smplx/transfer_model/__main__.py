@@ -14,6 +14,7 @@
 #
 # Contact: Vassilis Choutas, vassilis.choutas@tuebingen.mpg.de
 
+import utils.session
 import os
 import os.path as osp
 import sys
